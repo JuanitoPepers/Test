@@ -1,0 +1,30 @@
+name: Texte vers image
+
+on:
+  push:
+    paths:
+      - "texte.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install Pillow
+
+      - run: python generer_image.py
+
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add texte-genere.png
+          git commit -m "Mise à jour de l'image depuis texte.txt" || echo "rien à faire"
+          git push
