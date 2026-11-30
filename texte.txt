@@ -1,3 +1,3 @@
-Bonjour.
+Bonjour Test 2.
 Voici mon texte à jour.
 Il apparaîtra dans la signature.
