@@ -3,12 +3,13 @@ from PIL import Image, ImageDraw, ImageFont
 with open("texte.txt", "r", encoding="utf-8") as f:
     texte = f.read().strip()
 
-font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 24)
+# Taille de police alignée sur la signature (12 px comme le reste du texte)
+font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 16)
 lignes = texte.split("\n")
 
-padding = 20
+padding = 10
+hauteur_ligne = 20   # interligne réduit en conséquence
 largeur = max(font.getbbox(l)[2] for l in lignes if l) + padding * 2
-hauteur_ligne = 34
 hauteur = hauteur_ligne * len(lignes) + padding * 2
 
 img = Image.new("RGB", (largeur, hauteur), "white")
@@ -19,4 +20,3 @@ for ligne in lignes:
     y += hauteur_ligne
 
 img.save("texte-genere.png")
-print("Image générée :", img.size)
