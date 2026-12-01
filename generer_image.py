@@ -7,7 +7,7 @@ with open("texte.txt", "r", encoding="utf-8") as f:
 lignes = texte.split("\n")
 
 taille_police = 12          # demandé : reste 12
-echelle = 4                 # 4x pour des bords bien nets après réduction
+echelle = 8                 # 4x pour des bords bien nets après réduction
 hauteur_ligne = int(taille_police * 1.5)   # 18
 marge_gauche = 2            # collé à gauche
 marge_haut = 6
