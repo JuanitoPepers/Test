@@ -1,3 +1,4 @@
 Bonjour Test 2.
+Taille : 12.
 Voici mon texte à jour.
 Il apparaîtra dans la signature.
