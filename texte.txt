@@ -1,24 +1,15 @@
-Bonjour Test 2 👋
+Test v2 — rendu complet 🚀
 
-— ENUMERATION AVEC BULLETS —
-• Premier point simple
-• Deuxième point avec emoji 🎯
-• Troisième point avec accents : é à ç ù ô î
-•  Quatrième point avec double espace en début
+— PARAGRAPHE LONG HORIZONTAL —
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat, duis aute irure dolor in reprehenderit in voluptate velit esse cillum 📌
 
-— ENUMERATION AUTRE FORMAT —
-- Tiret simple
-→ Flèche
-✅ Coche verte
-★ Étoile
-✔ Check
+— LISTE COURTE —
+• puce 1
+• puce 2 🎯
+• puce 3 avec accents éèêëàâçîïôöûü
 
-— CAS PARTICULIERS —
-Chiffres et heure : 09:43 01/12/2026
-MIX majuscules/minuscules ET PONCTUATION !!! ???
-Symboles : € £ § © ® ± × ÷
-Une ligne très longue pour tester si l'image s'élargit sans coupure du texte
-Troisième niveau d'indentation :
-      • Point imbriqué avec espaces devant
-
-Dernière ligne sans emoji. Fin 🏁
+— LIGNES TRES DIFFERENTES —
+Court.
+Une ligne moyennement longue, sans emoji.
+09:43 01/12/2026 ✅ téléphone +33 6 12 34 56 78 📞 email test2@exemple.fr ✉️
+FIN 🏁
