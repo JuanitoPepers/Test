@@ -4,7 +4,7 @@ with open("texte.txt", "r", encoding="utf-8") as f:
     texte = f.read().strip()
 
 # Taille de police alignée sur la signature (12 px comme le reste du texte)
-font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 16)
+font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 11)
 lignes = texte.split("\n")
 
 padding = 10
