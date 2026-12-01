@@ -1,4 +1,24 @@
 Bonjour Test 2 👋
-Taille : 7 📏
-Voici mon texte à jour 09:43 01/12/2026 🕐 ✅
-Il apparaîtra dans la signature 📝
+
+— ENUMERATION AVEC BULLETS —
+• Premier point simple
+• Deuxième point avec emoji 🎯
+• Troisième point avec accents : é à ç ù ô î
+•  Quatrième point avec double espace en début
+
+— ENUMERATION AUTRE FORMAT —
+- Tiret simple
+→ Flèche
+✅ Coche verte
+★ Étoile
+✔ Check
+
+— CAS PARTICULIERS —
+Chiffres et heure : 09:43 01/12/2026
+MIX majuscules/minuscules ET PONCTUATION !!! ???
+Symboles : € £ § © ® ± × ÷
+Une ligne très longue pour tester si l'image s'élargit sans coupure du texte
+Troisième niveau d'indentation :
+      • Point imbriqué avec espaces devant
+
+Dernière ligne sans emoji. Fin 🏁
