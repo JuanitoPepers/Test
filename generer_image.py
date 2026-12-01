@@ -1,48 +1,39 @@
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageFont
 from pilmoji import Pilmoji
 
-# 1. Lecture du texte
 with open("texte.txt", "r", encoding="utf-8") as f:
     texte = f.read().strip()
 
 lignes = texte.split("\n")
 
-# 2. Paramètres
-taille_police = 10        # taille du texte en px
-echelle = 3                # facteur de supersampling (anti-pixelisation)
+taille_police = 12
+echelle = 3
 hauteur_ligne = int(taille_police * 1.5)
-padding = 40
+marge_gauche = 4          # quasi collé à gauche
+marge_verticale = 12      # petit espace haut/bas
 
 font = ImageFont.truetype(
     "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
     taille_police * echelle
 )
 
-# 3. Calcul de la taille de l'image
+# Taille de l'image
 with Pilmoji(Image.new("RGB", (1, 1))) as test_pilmoji:
     largeur = max(
         (test_pilmoji.getsize(l, font)[0] for l in lignes if l),
         default=100
-    ) + padding * 2
+    ) + marge_gauche * 2
 
-hauteur = hauteur_ligne * echelle * len(lignes) + padding * 2
+hauteur = hauteur_ligne * echelle * len(lignes) + marge_verticale * 2 * echelle
 
-# 4. Dessin (en grande taille, puis réduction = net)
+# Dessin en 3x
 img = Image.new("RGB", (largeur, hauteur), "white")
-hauteur_ligne_grande = hauteur_ligne * echelle
-padding_grand = padding * echelle
-
 with Pilmoji(img) as pilmoji:
-    y = padding_grand
+    y = marge_verticale * echelle
     for ligne in lignes:
-        pilmoji.text((padding_grand, y), ligne, font=font, fill=(51, 51, 51))
-        y += hauteur_ligne_grande
+        pilmoji.text((marge_gauche * echelle, y), ligne, font=font, fill=(51, 51, 51))
+        y += hauteur_ligne * echelle
 
-# 5. Réduction douce (LANCZOS = anti-aliasing de qualité)
-img = img.resize(
-    (int(largeur / echelle), int(hauteur / echelle)),
-    Image.LANCZOS
-)
-
+# Réduction nette
+img = img.resize((int(largeur / echelle), int(hauteur / echelle)), Image.LANCZOS)
 img.save("texte-genere.png")
-print("Image créée : texte-genere.png")
