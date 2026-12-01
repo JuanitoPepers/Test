@@ -8,7 +8,7 @@ with open("texte.txt", "r", encoding="utf-8") as f:
 lignes = texte.split("\n")
 
 # 2. Paramètres
-taille_police = 36        # taille du texte en px
+taille_police = 10        # taille du texte en px
 echelle = 3                # facteur de supersampling (anti-pixelisation)
 hauteur_ligne = int(taille_police * 1.5)
 padding = 40
