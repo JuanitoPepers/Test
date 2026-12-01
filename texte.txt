@@ -1,15 +1,11 @@
-Test v2 — rendu complet 🚀
+Prénom NOM 👔
 
-— PARAGRAPHE LONG HORIZONTAL —
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat, duis aute irure dolor in reprehenderit in voluptate velit esse cillum 📌
+Role – Département ✨
+• +33 (0)0 00 00 00 00 📞 | email@entreprise.fr ✉️
+• Site : https://www.entreprise.fr 🌐
+• 4 boulevard – 99999 VILLE 📍
 
-— LISTE COURTE —
-• puce 1
-• puce 2 🎯
-• puce 3 avec accents éèêëàâçîïôöûü
+Ligne unique très longue pour vérifier que l'image s'élargit sans couper : horaires d'ouverture lundi-vendredi 09:00-18:00 🕐
 
-— LIGNES TRES DIFFERENTES —
-Court.
-Une ligne moyennement longue, sans emoji.
-09:43 01/12/2026 ✅ téléphone +33 6 12 34 56 78 📞 email test2@exemple.fr ✉️
-FIN 🏁
+Test symboles : €£§©® ±×÷ → ← ★ ✔ ✅
+Dernière ligne 🏁
