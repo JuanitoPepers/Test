@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install Pillow
+      - run: pip install Pillow pilmoji
 
       - run: python generer_image.py
 
