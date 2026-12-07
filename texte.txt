@@ -1,11 +1,1 @@
-Prénom NOM 👔
-
-Role – Département ✨
-• +33 (0)0 00 00 00 00 📞 | email@entreprise.fr ✉️
-• Site : https://www.entreprise.fr 🌐
-• 4 boulevard – 99999 VILLE 📍
-
-Ligne unique très longue pour vérifier que l'image s'élargit sans couper : horaires d'ouverture lundi-vendredi 09:00-18:00 🕐
-
-Test symboles : €£§©® ±×÷ → ← ★ ✔ ✅
-Dernière ligne 🏁
+Bonjour
